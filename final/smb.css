@@ -8,6 +8,7 @@ nav {
     display:flex;
     gap:5px;
     justify-content: center;
+    flex-wrap:wrap;
 }
 
 nav a {
@@ -16,15 +17,60 @@ nav a {
     border:5px solid blue;
     padding:5px;
     text-align: center;
+    min-width: 100px;
 }
 
 nav a:hover {
     background-color: rgb(127, 255, 159);
 }
 
+.current {
+    background-color: aquamarine;
+    color:red;
+}
+
+.tablediv {
+    display:flex;
+}
+
+#levels {
+    border:5px solid skyblue;
+    color:black;
+    background-color: skyblue;
+    width:300px;
+    text-align: center;
+    min-width: 230px;
+}
+
+#levels th {
+    border:5px solid whitesmoke;
+    background-color: aqua;
+}
+
+#levels td {
+    border:5px solid black;
+    padding: 5px 10px;
+}
+
+.reqlvl {
+    background-color: rgb(89, 255, 47);
+}
+
+.nonreqlvl {
+    background-color: rgba(255, 25, 0, 0.692);
+}
+
 @media ONLY screen AND (max-width:500px) {
     nav {
         flex-direction: column;
         font-size:x-large;
+    }
+
+    .tablediv {
+        flex-direction: column;
+    }
+    
+    #levels {
+        width:100%;
     }
 }

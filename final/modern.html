@@ -15,14 +15,52 @@
         <a href="smb.html">Super Mario Bros.</a>
         <a href="tricks.html">Speedrun Tricks</a>
         <a href="early.html">Early Speedruns</a>
-        <a href="modern.html">Modern Speedruns</a>
+        <a href="modern.html" class="current">Modern Speedruns</a>
         <a href="speedrunners.html">Speedrunners</a>
     </nav>
     <main>
-
+        <form action="speedrunapplication.js" method="post" id="speedrunForm">
+            <fieldset>
+                <legend>Submit a Speedrun</legend>
+                <div class="form-row">
+                    <label for="username">Name</label>
+                    <input id="username" type="text" name="username" placeholder="username">
+                </div>
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" name="email" placeholder="speed@run.com">
+                </div>
+                <div class="form-row">
+                    <label for="submission">Video of your speedrun</label>
+                    <input id="submission" type="file">
+                </div>
+                <div class="form-row">
+                    <label for="submissionurl">URL of Speedrun</label>
+                    <input id="submission" type="url" placeholder="youtube.com/speedrun">
+                </div>
+                <div class="form-row">
+                    <label for="time">Time</label>
+                    <input id="time" type="text" placeholder="00:00:000">
+                </div>
+                <div class="form-row">
+                    <label for="catagory">Speedrun Catagory</label>
+                    <select name="catagory" id="catagory">
+                        <option value="" disabled selected>Speedrun</option>
+                        <option value="Any">Any%</option>
+                        <option value="100">100%</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <input type="submit">
+                </div>
+            </fieldset>
+        </form>
+        <h2>The Race towards Perfection</h2>
+        <p>It is rare that a video game reaches its fastest feasable time beaten. </p>
     </main>
     <footer>
         <p>&copy; Troy Schwalger</p>
     </footer>
+    <script src="speedrunapplication.js"></script>
 </body>
 </html>
