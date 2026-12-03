@@ -60,6 +60,27 @@ nav a:hover {
     background-color: rgba(255, 25, 0, 0.692);
 }
 
+#speedsters {
+    border:5px solid darkmagenta;
+    background-color: magenta;
+    color: rgb(41, 0, 30);
+    margin-top: 10px;
+}
+
+#speedsters caption {
+    font-size: xx-large;
+    background-color: rgb(234, 117, 227);
+    border: 5px solid darkorchid;
+}
+
+#speedsters th {
+    border:3px solid darkmagenta;
+}
+
+#speedsters tr:nth-child(even) {
+    background-color: blueviolet;
+}
+
 @media ONLY screen AND (max-width:500px) {
     nav {
         flex-direction: column;
@@ -72,5 +93,9 @@ nav a:hover {
     
     #levels {
         width:100%;
+    }
+
+    #speedsters {
+        width: 100%;
     }
 }
