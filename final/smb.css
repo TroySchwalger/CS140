@@ -81,6 +81,12 @@ nav a:hover {
     background-color: blueviolet;
 }
 
+.split {
+    display:flex;
+    gap:5px;
+    background-color: rgb(255, 227, 190);
+}
+
 @media ONLY screen AND (max-width:500px) {
     nav {
         flex-direction: column;
@@ -97,5 +103,13 @@ nav a:hover {
 
     #speedsters {
         width: 100%;
+    }
+
+    .split {
+        flex-direction: column;
+        width:100%;
+    }
+    .split iframe {
+        width:100%;
     }
 }
