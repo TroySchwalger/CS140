@@ -74,7 +74,7 @@ nav a:hover {
     background-color: magenta;
     color: rgb(41, 0, 30);
     margin-top: 10px;
-    min-width: 300px;
+    min-width: 500px;
 }
 
 #speedsters caption {
@@ -153,6 +153,7 @@ input[type="submit"] {
     }
 
     #speedsters {
+        min-width:0px;
         width: 100%;
     }
 
