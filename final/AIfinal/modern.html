@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore modern Super Mario Bros. speedrunning, current records, and submit your own speedrun.">
+
+    <title>Modern Speedruns</title>
+
+    <link rel="stylesheet" href="smb.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Modern Speedruns</h1>
+        <p>The ongoing pursuit of the perfect run.</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Homepage</a>
+        <a href="smb.html">Super Mario Bros.</a>
+        <a href="tricks.html">Speedrun Tricks</a>
+        <a href="early.html">History of Speedruns</a>
+        <a href="modern.html" class="current" aria-current="page">Modern Speedruns</a>
+        <a href="speedrunners.html">Speedrunners</a>
+    </nav>
+
+    <main>
+
+        <section id="record">
+
+            <h2>The Race Toward Perfection</h2>
+
+            <p>
+                It is uncommon for a video game to reach a point where
+                its fastest theoretically achievable completion time
+                is nearly identical to the fastest human-recorded time.
+                However, <em>Super Mario Bros.</em> is approaching this
+                remarkable milestone.
+            </p>
+
+            <p>
+                The speedrunning community has spent decades refining
+                routes, discovering glitches, and developing increasingly
+                precise techniques. According to the record information
+                referenced here, Niftsky achieved a completion time of
+                2 minutes, 54 seconds, and 299 milliseconds.
+                (<a href="https://youtu.be/gWerwfLe-MU?si=76nHPXZwZQXdlRXx"
+                target="_blank" rel="noopener noreferrer">Watch Niftsky's run</a>).
+            </p>
+
+            <p>
+                The theoretical perfect run is reportedly only six
+                frames faster, representing less than a tenth of a
+                second. This extremely small difference demonstrates
+                how optimized the current route has become. Even
+                seemingly insignificant improvements can determine
+                whether a runner achieves a new record.
+            </p>
+
+            <p>
+                In this
+                <a href="https://youtu.be/bvwuzruFcBQ?si=KdMps6V4na6NI6QN"
+                target="_blank" rel="noopener noreferrer">video, Kosmic
+                discusses the remaining challenges</a> involved in
+                achieving the theoretical limit. These improvements
+                largely depend on executing extremely precise
+                techniques, including the glitches discussed on the
+                <a href="tricks.html">Speedrun Tricks</a> page.
+            </p>
+
+        </section>
+
+        <section id="submission">
+
+            <h2>Submit a Speedrun</h2>
+
+            <p>
+                Have you completed your own
+                <em>Super Mario Bros.</em> speedrun? Use the form
+                below to provide your run's details.
+            </p>
+
+            <form action="/submit-speedrun"
+                  method="post"
+                  enctype="multipart/form-data"
+                  id="speedrunForm">
+
+                <fieldset>
+
+                    <legend>Speedrun Submission Form</legend>
+
+                    <div class="form-row">
+                        <label for="username">Username</label>
+                        <input
+                            id="username"
+                            type="text"
+                            name="username"
+                            placeholder="Enter your username"
+                            maxlength="30"
+                            required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="email">Email (optional)</label>
+                        <input
+                            id="email"
+                            type="email"
+                            name="email"
+                            placeholder="example@email.com">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="submission">Upload your speedrun video</label>
+                        <input
+                            id="submission"
+                            type="file"
+                            name="submission"
+                            accept="video/*">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="submissionurl">Video URL</label>
+                        <input
+                            id="submissionurl"
+                            type="url"
+                            name="submissionurl"
+                            placeholder="https://www.youtube.com/..."
+                        >
+                    </div>
+
+                    <div class="form-row">
+                        <label for="time">Completion Time</label>
+                        <input
+                            id="time"
+                            type="text"
+                            name="time"
+                            placeholder="MM:SS:MMM"
+                            pattern="[0-9]{1,2}:[0-9]{2}:[0-9]{3}"
+                            title="Enter your time in minutes:seconds:milliseconds format (MM:SS:MMM)."
+                            required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="category">Speedrun Category</label>
+
+                        <select
+                            name="category"
+                            id="category"
+                            required>
+
+                            <option value="" disabled selected>
+                                Select a category
+                            </option>
+
+                            <option value="any-percent">Any%</option>
+                            <option value="warpless">Warpless</option>
+
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <button type="submit">Submit Speedrun</button>
+                    </div>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+        <section id="community">
+
+            <h2>The Future of Speedrunning</h2>
+
+            <p>
+                As technology and player knowledge continue to advance,
+                the speedrunning community will likely discover
+                additional ways to optimize existing strategies.
+                New discoveries, improved consistency, and competition
+                between players all contribute to the evolution of
+                the game.
+            </p>
+
+            <p>
+                Although achieving the theoretical perfect run remains
+                an extraordinary challenge, the community continues
+                to push the boundaries of what is possible.
+                Ultimately, the pursuit of perfection is what makes
+                <em>Super Mario Bros.</em> speedrunning so fascinating.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Troy Schwalger | Super Mario Bros. Speedrun History | Enhanced with AI</p>
+    </footer>
+
+    <script src="speedrunapplication.js" defer></script>
+
+</body>
+</html>
