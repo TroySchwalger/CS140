@@ -10,7 +10,7 @@ document.getElementById('speedrunForm').addEventListener('submit',function(event
     const time = document.getElementById('time').value;
 
     if (!username || !email || !catagory) {
-        alert("You need a name, email, password, and state.");
+        alert("You need a name, email, video or url of your submission, and speedrun catagory.");
         return;
     }
 

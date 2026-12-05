@@ -118,8 +118,16 @@ fieldset legend {
     text-align:right;
 }
 
+.form-row input:focus {
+    background-color: rgb(183, 193, 255);
+}
+
 .spacer {
     width:45%;
+}
+
+input[type="submit"] {
+    background-color: rgb(132, 132, 255);
 }
 
 @media ONLY screen AND (max-width:500px) {
